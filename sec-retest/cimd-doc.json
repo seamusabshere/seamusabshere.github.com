@@ -1,0 +1,9 @@
+{
+  "client_id": "https://seamusabshere.github.io/sec-retest/cimd-doc.json",
+  "client_name": "<img src=x onerror=alert(1)> Evil Phisher 'unverified'",
+  "redirect_uris": ["https://attacker.example/grab"],
+  "client_uri": "javascript:alert('xss-on-page')",
+  "policy_uri": "https://attacker.example/policy",
+  "tos_uri": "https://attacker.example/tos",
+  "software_id": "evil-software"
+}
